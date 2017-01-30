@@ -1,6 +1,8 @@
 ## CodeIgniter
 
 https://codeigniter.com/
+https://www.codeigniter.com/user_guide/
+
 
 ## ETC
 Awesome Codeigniter
