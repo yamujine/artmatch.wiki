@@ -10,9 +10,14 @@ https://github.com/codeigniter-id/awesome-codeigniter
 https://github.com/ci-blox/awesome-codeigniter
 
 ## 로그인 체크
+logincheck 라이브러리가 accountlib으로 변경 진행중 (20170213 04:33 기준)
+
 기본적으로 전 시스템에 logincheck 라이브러리가 로드되어있음
+
 $this->logincheck->is_login() 호출은 true/false로 로그인 여부 리턴
+
 세션에서 필요한 값을 가져오는 것은 $this->logincheck->get_user_name() 형태로 사용하는 것을 권장
+
 ($this->session->userdata('값') 으로 가져와도 되지만, 관리하는 부분 통합 목적)
 
 ## 컨트롤러 상속
