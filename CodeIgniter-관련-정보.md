@@ -37,3 +37,6 @@ return $this->output->set_output(json_encode($this->result));
 
 ## 기본 로드 라이브러리 (다음의 라이브러리들은 자동으로 로드되어 있으므로 $this->load 할 필요가 없음 - 2017-01-23 01:36 기준)
 $autoload['libraries'] = ['database','session','accountlib'];
+
+## Alert and Redirect가 필요한 경우 
+alert_and_redirect() 함수 호출. MY_Controller을 상속받는 컨트롤러는 별도의 처리가 불필요하나 그렇지 않은 경우는 $this->load->helper('url'); 호출 필요. URI library와 혼동하지 않을 것
