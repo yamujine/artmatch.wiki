@@ -7,6 +7,35 @@
 * 내 프로필 페이지 -> /users/me
 * 회원 프로필 페이지 -> /users/<user_id>
 
+## API
+### login
+
+### users
+
+### pick
+* api/pick
+method: POST
+session: user_id
+form: type, type_id
+
+### comments
+* api/comments
+method: POST
+form: 
+
+* api/comments/delete
+method: POST
+form: 
+
+* api/comments/insert
+method: POST
+form: 
+
+* api/comments/update
+method: POST
+form: 
+
+
 ## 참고
 서버 - 기획 초안에 따른 route 설정
 https://github.com/yamujine/artmatch/issues/16
