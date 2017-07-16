@@ -2,6 +2,18 @@
 * constants.php 참고
 * 서버 상수값 https://github.com/yamujine/artmatch/wiki/%EC%84%9C%EB%B2%84-%EC%83%81%EC%88%98%EA%B0%92
 
+## exhibitions
+| Field | Type | 설명 |
+|---|---|---|
+|id|int(11)|전시회 id|
+|place_id|int(11)|장소 id|
+|start_date|datetime|시작일|
+|end_date|datetime|종료일|
+|title|varchar(70)|전시회 이름|
+|artwork_count|smallint(5) unsigned||
+|is_free|tinyint(1)||
+|is_applicable|tinyint(4)||
+
 ## apply
 | Field | Type | 설명 |
 |---|---|---|
