@@ -1,5 +1,6 @@
 ## 참고
-constants.php 참고
+* constants.php 참고
+* 서버 상수값 https://github.com/yamujine/artmatch/wiki/%EC%84%9C%EB%B2%84-%EC%83%81%EC%88%98%EA%B0%92
 
 ## apply
 | Field | Type | 설명 |
